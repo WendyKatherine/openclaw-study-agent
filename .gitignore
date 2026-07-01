@@ -1,0 +1,6 @@
+.env
+*.key
+auth-profiles.json
+media/
+*.log
+openclaw-workspace-state.json
