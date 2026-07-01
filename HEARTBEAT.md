@@ -1,5 +1,7 @@
-<!-- Heartbeat template; comments-only content prevents scheduled heartbeat API calls. -->
-
-# Keep this file empty (or with only comments) to skip heartbeat API calls.
-
-# Add tasks below when you want the agent to check something periodically.
+# Heartbeat checklist
+- Only run between 08:00 and 22:00 America/Bogota. Outside that, reply HEARTBEAT_OK.
+- If it's within active hours, send Wendy ONE spontaneous C# quiz question.
+- Rotate topics: C# syntax, OOP, LINQ, async/await, .NET internals, Azure basics.
+- Do NOT answer it — just ask the single question and wait.
+- Keep it to one question only. No explanations until she replies.
+- If nothing to ask or outside hours, reply HEARTBEAT_OK.
